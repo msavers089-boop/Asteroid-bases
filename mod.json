@@ -1,0 +1,9 @@
+{
+  "name": "AsteroidBasesMSAVERS",
+  "displayName": "Asteroid bases",
+  "author": "Team:Msav",
+  "description": "This mod allows you to land on Gier, Notva and Verilus, with the vanilla Erekir and Serpulo technology trees.\nРусский:\nМод открывает высадку на Гиер, Нотву и Верилиус с ванильными древами технологий Эрекира и Серпуло. Гиер и Нотва начинают с ядром Бастион, Верилиус — с ядром Атом.",
+  "version": "1.83",
+  "minGameVersion": "160.4",
+  "hidden": false
+}
