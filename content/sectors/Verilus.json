@@ -1,1 +1,8 @@
-
+{
+  "type": "SectorPreset",
+  "name": "Verilus",
+  "planet": "verilus",
+  "sector": 1,
+  "captureWave": 0,
+  "difficulty": 1
+}
